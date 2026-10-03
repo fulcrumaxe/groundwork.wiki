@@ -7,3 +7,4 @@ Welcome to the groundwork wiki!
 - [Batch 5 demos](Batch-5-Demos)
 - [Batch 6 demos](Batch-6-Demos)
 - [Batch 7 demos](Batch-7-Demos)
+- [Batch 8 demos](Batch-8-Demos)
