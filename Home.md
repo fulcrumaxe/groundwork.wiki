@@ -16,3 +16,4 @@ Welcome to the groundwork wiki!
 - [Batch 14 demos](Batch-14-Demos)
 - [Batch 15 demos](Batch-15-Demos)
 - [Batch 16 demos](Batch-16-Demos)
+- [Batch 17 demos](Batch-17-Demos)
