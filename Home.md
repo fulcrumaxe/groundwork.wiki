@@ -20,3 +20,5 @@ Welcome to the groundwork wiki!
 - [Batch 18 demos](Batch-18-Demos)
 - [Batch 19 demos](Batch-19-Demos)
 - [Batch 20 demos](Batch-20-Demos)
+- [Batch 21 demos](Batch-21-Demos)
+- [Batch 22 demos](Batch-22-Demos)
