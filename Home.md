@@ -24,3 +24,4 @@ Welcome to the groundwork wiki!
 - [Batch 22 demos](Batch-22-Demos)
 - [Batch 23 demos](Batch-23-Demos)
 - [Batch 24 demos](Batch-24-Demos)
+- [Batch 25 demos](Batch-25-Demos)
